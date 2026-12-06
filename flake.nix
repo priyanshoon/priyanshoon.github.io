@@ -5,12 +5,13 @@
   };
 
   outputs = inputs:
-    inputs.flake-utils.lib.eachDefaultSystem (system:
-      let
-        pkgs = (import (inputs.nixpkgs) { inherit system; });
+    inputs.flake-utils.lib.eachDefaultSystem (
+      system: let
+        pkgs = import (inputs.nixpkgs) {inherit system;};
       in {
         devShell = pkgs.mkShell {
-          buildInputs=[
+          buildInputs = [
+            pkgs.nodejs
             pkgs.pnpm
             pkgs.typescript
             pkgs.astro-language-server

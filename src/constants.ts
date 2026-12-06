@@ -6,6 +6,7 @@ import IconWhatsapp from "@/assets/icons/IconWhatsapp.svg";
 import IconFacebook from "@/assets/icons/IconFacebook.svg";
 import IconTelegram from "@/assets/icons/IconTelegram.svg";
 import IconPinterest from "@/assets/icons/IconPinterest.svg";
+import IconTangled from "@/assets/icons/IconTangled.svg";
 import { SITE } from "@/config";
 
 interface Social {
@@ -17,17 +18,23 @@ interface Social {
 
 export const SOCIALS: Social[] = [
   {
+    name: "Tangled",
+    href: "https://tangled.org/priyanshoon.bsky.social",
+    linkTitle: `${SITE.title} on Tangled`,
+    icon: IconTangled,
+  },
+  {
     name: "GitHub",
     href: "https://github.com/priyanshoon/",
     linkTitle: `${SITE.title} on GitHub`,
     icon: IconGitHub,
   },
   {
-      name: "X",
-      href: "https://x.com/priyansh00n",
-      linkTitle: `${SITE.title} on X`,
-      icon: IconBrandX
-  }
+    name: "X",
+    href: "https://x.com/priyansh00n",
+    linkTitle: `${SITE.title} on X`,
+    icon: IconBrandX,
+  },
 ] as const;
 
 export const SHARE_LINKS: Social[] = [
