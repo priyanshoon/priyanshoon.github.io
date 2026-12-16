@@ -15,8 +15,6 @@ Things that can serve as conversation starters for you are given below -
 - Playing chess
 - Hacking networks, system and all that shit
 
-[Here is my resume (hire me (^\_^))](https://priyanshoon.github.io/main.pdf)
-
 ### Contact
 
 - Email: **priyanshoon**[at]**proton**[dot]**me**
