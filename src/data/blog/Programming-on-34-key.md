@@ -16,15 +16,15 @@ description: "I just wanted a mechanical keyboard… but fell into the rabbit ho
 
 Back in Jul 2025 I decided to purchase a mechanical keyboard, before that I used to use membrane keyboard (yeah ik).
 So I started researching which keyboard would satisfy my needs and comes with in my budget (3k INR something).
-I have gone through everything about keyboard, like what are switches, normal 
+I have gone through everything about keyboard, like what are switches, normal
 keyboard, split keyboard (the commercial one like kenesis) and many more things about keyboard. By the end of my
-research I came to know *man what the holy hell*. 
+research I came to know _man what the holy hell_.
 
 I would have never imagined that keyboard could be so much expensive like fucking 30k, 60k INR. But anyways as my budget was
 not that much I decided to go with cosmic byte.
 
 After placing an order for cosmic byte, at night I stumbled upon a youtube video (cosmic intervention). That video was
-talking about self made split ergonomic keyboard (that has only 34 keys in it). [Here the video link.](https://www.youtube.com/watch?v=unMXQTSQEak) 
+talking about self made split ergonomic keyboard (that has only 34 keys in it). [Here the video link.](https://www.youtube.com/watch?v=unMXQTSQEak)
 
 Upon watching this video made me more curious, I cancelled my order for cosmic byte and started researching again about open source split keyboard
 There are many open source keyboards that are available in internet, like crkbd, ferris sweep (this one is mine), dactyle manuform, etc.
@@ -33,14 +33,14 @@ I don't know tbh, if I were to start again then I would have gone with crkbd ins
 this [article](https://www.snprajwal.com/blog/ferricy-custom-split-keyboard/) to
 build and configure my ferris sweep. Also this is one of the reason I choosed ferris sweep because at the time of researching
 I observed that those who have build these types of keyboards are mainly foreigners. Then one who wrote that article was of my country
-(please don't take it in a wrong way, being from the same country assured me that I could get the all the parts for the build). 
+(please don't take it in a wrong way, being from the same country assured me that I could get the all the parts for the build).
 
 Now comes the parts that I hated the most. Sourcing the parts, especially the pcb for board (this alone haunted me for day and night).
 
 When I ordered my pcb from [JLC PCB](https://jlcpcb.com/) I didn't know that time that ordering things from different country
 comes with additional import tax. On top of it people on discord said to me that India charges somewhat 70% on import tax if
 that was not business related. This shit haunted me so much, I don't have money.
-During that time I spend all my money in switches, keycaps, laser cut board and 
+During that time I spend all my money in switches, keycaps, laser cut board and
 other parts of keyboard including a soldering machine. Fortunatly the tax isn't that much that I was expecting but the courier charges are
 so unjustified. God Bless India.
 

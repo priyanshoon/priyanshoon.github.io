@@ -13,24 +13,41 @@ const { noMarginTop = false } = Astro.props;
 
 <footer class:list={["w-full", { "mt-auto": !noMarginTop }]}>
   <Hr noPadding />
-  <br>
-  <div id="websutra-ring" style="color: #ffffff; padding: 12px; text-align: center; font-family: Geist Mono; font-size: 15px;">
-      <p style="margin: 0 0 6px 0; font-weight: bold;"> Member of <a href="https://webring.blackpiratex.com">WebSutra Webring</a></p>
-      <a href="https://webring.blackpiratex.com/api/ring?action=prev&slug=YOUR-MEMBER-SLUG" style="color: #ffffff; margin-right: 10px;">[ &lt;&lt; Prev ]</a>
-      <a href="https://webring.blackpiratex.com/api/ring?action=random" style="color: #ffffff; margin-right: 10px;">[ Random ]</a>
-      <a href="https://webring.blackpiratex.com/api/ring?action=next&slug=YOUR-MEMBER-SLUG" style="color: #ffffff;">[ Next &gt;&gt; ]</a>
+  <br />
+  <div
+    id="websutra-ring"
+    style="color: #ffffff; padding: 12px; text-align: center; font-family: Geist Mono; font-size: 15px;"
+  >
+    <p style="margin: 0 0 6px 0; font-weight: bold;">
+      Member of <a href="https://webring.blackpiratex.com">WebSutra Webring</a>
+    </p>
+    <a
+      href="https://webring.blackpiratex.com/api/ring?action=prev&slug=YOUR-MEMBER-SLUG"
+      style="color: #ffffff; margin-right: 10px;">[ &lt;&lt; Prev ]</a
+    >
+    <a
+      href="https://webring.blackpiratex.com/api/ring?action=random"
+      style="color: #ffffff; margin-right: 10px;">[ Random ]</a
+    >
+    <a
+      href="https://webring.blackpiratex.com/api/ring?action=next&slug=YOUR-MEMBER-SLUG"
+      style="color: #ffffff;">[ Next &gt;&gt; ]</a
+    >
   </div>
   <div class="mt-4 flex justify-center gap-1">
     <a href="https://nixos.org" target="_blank" rel="noopener noreferrer">
-      <img src="/assets/images/footers/button_nix.gif" alt="i love reproducing">
+      <img
+        src="/assets/images/footers/button_nix.gif"
+        alt="i love reproducing"
+      />
     </a>
     <a href="https://neovim.io" target="_blank" rel="noopener noreferrer">
-      <img src="/assets/images/footers/button_neovim.png" alt="Neovim">
+      <img src="/assets/images/footers/button_neovim.png" alt="Neovim" />
     </a>
     <a href="/rss.xml">
-      <img src="/assets/images/footers/rss_button.gif" alt="RSS feed">
+      <img src="/assets/images/footers/rss_button.gif" alt="RSS feed" />
     </a>
-    <img src="/assets/images/footers/markdown_button.gif" alt="Markdown">
+    <img src="/assets/images/footers/markdown_button.gif" alt="Markdown" />
   </div>
   <div
     class="flex flex-col items-center justify-between py-6 sm:flex-row-reverse sm:py-4"

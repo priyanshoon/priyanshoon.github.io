@@ -65,27 +65,26 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 
 async function loadLocalFont(filename: string): Promise<ArrayBuffer> {
-    const file = await readFile(
-        path.join(process.cwd(), "public", "fonts", filename)
-    );
+  const file = await readFile(
+    path.join(process.cwd(), "public", "fonts", filename)
+  );
 
-    return file.buffer.slice(
-        file.byteOffset,
-        file.byteOffset + file.byteLength
-    ) as ArrayBuffer;
+  return file.buffer.slice(
+    file.byteOffset,
+    file.byteOffset + file.byteLength
+  ) as ArrayBuffer;
 }
 
 async function loadGoogleFonts() {
-    const [regular, bold] = await Promise.all([
-        loadLocalFont("GeistMono-Regular.ttf"),
-        loadLocalFont("GeistMono-Bold.ttf"),
-    ]);
+  const [regular, bold] = await Promise.all([
+    loadLocalFont("GeistMono-Regular.ttf"),
+    loadLocalFont("GeistMono-Bold.ttf"),
+  ]);
 
-    return [
-        { name: "Geist Mono", data: regular, weight: 400, style: "normal" },
-        { name: "Geist Mono", data: bold, weight: 700, style: "normal" },
-    ];
+  return [
+    { name: "Geist Mono", data: regular, weight: 400, style: "normal" },
+    { name: "Geist Mono", data: bold, weight: 700, style: "normal" },
+  ];
 }
 
 export default loadGoogleFonts;
-

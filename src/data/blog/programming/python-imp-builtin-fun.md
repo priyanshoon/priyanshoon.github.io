@@ -11,9 +11,10 @@ description: "Let's talk about some higher order builtin functions in python."
 ---
 
 The wikipedia defination of [Higher Order Functions](https://en.wikipedia.org/wiki/Higher-order_function) is -
+
 > In mathematics and computer science, a higher-order function (HOF) is a function that does at least one of the following:
 > takes one or more functions as arguments (i.e. a procedural parameter, which is a parameter of a procedure that is itself a procedure),
-returns a function as its result.
+> returns a function as its result.
 
 To understand this more clearly here is a example of First Class Functions.
 
@@ -28,6 +29,7 @@ print(f(2)) # 4
 ```
 
 **First Class Functions**: The functions that treated like any other values (yes even `None`). This means -
+
 - store them in variables
 - pass them as an arguments
 - return them from functions
@@ -66,7 +68,7 @@ an [iterable](https://docs.python.org/3/glossary.html#term-iterable) as inputs.
 It returns an iterator that applies the function to
 every item, yielding the results.
 
-![map python](./imgs/map.png) 
+![map python](./imgs/map.png)
 
 ```python
 def square(x):
@@ -80,12 +82,13 @@ print(list(squared_nums))
 ```
 
 # Fiter
+
 The built-in [filter](https://docs.python.org/3/library/functions.html#filter) function
 takes a function and an iterable and returns an iterator
 that only contains elements from the original iterable where the result of the
 function on that item returned `True`.
 
-![filter python](./imgs/filter.png) 
+![filter python](./imgs/filter.png)
 
 ```python
 def is_even(x):
@@ -101,7 +104,7 @@ print(evens)
 
 The builtin [functools.reduce()](https://docs.python.org/3/library/functools.html#functools.reduce) function
 takes a function and a list of values, and applies the function to each value
-in the list, _accumulating a single result_ as it goes.
+in the list, *accumulating a single result* as it goes.
 
 <!-- ![reduce python](./imgs/reduce.png)  -->
 
@@ -126,7 +129,7 @@ print(sum)
 # Zip
 
 The [zip](https://docs.python.org/3/library/functions.html#zip) function takes
-two iterables, and returns a _new_ iterable where each
+two iterables, and returns a *new* iterable where each
 element is a tuple containing one element from each of the original iterables.
 
 ```python

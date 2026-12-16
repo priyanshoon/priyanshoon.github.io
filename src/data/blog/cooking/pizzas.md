@@ -9,7 +9,7 @@ tags:
 description: "I made homemade pizza all by myself. And it was really great and dead simple."
 ---
 
-![paneer pizza](./imgs/paneer_pizza.jpg) 
+![paneer pizza](./imgs/paneer_pizza.jpg)
 
 Let's make pizza, no bullshit guide. I made 2 pizzas and process are almost same in both.
 
@@ -47,12 +47,12 @@ Now comes the part where all dots will connect. This is also very simple tbh, ju
 follow the below steps -
 
 - Apply pizza sauce to your dough (2-3 spoons)
-- Put fuck tons of cheese on top of that dough. 
+- Put fuck tons of cheese on top of that dough.
 - Put Chicken on `random.rand()` places on that dough.
 - Put Veggies like simla mirch, onion, olive and tomato.
 - Apply some cheese again to it.
 
-Now you are almost ready, it's time for cook that kaccha pizza and make it 
+Now you are almost ready, it's time for cook that kaccha pizza and make it
 pakka pizza. An important note -
 
 **I have a microwave with conventional mode which I can use it as oven.** If you don't have
@@ -65,4 +65,3 @@ paneer pizza is almost same, you just have replace paneer with chicken.
 
 I did all this in my first try, damn me... Also the photo at the starting of the blog
 is paneer pizza.
-
