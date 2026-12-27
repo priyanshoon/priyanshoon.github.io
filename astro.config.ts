@@ -26,7 +26,7 @@ export default defineConfig({
     remarkPlugins: [remarkToc, [remarkCollapse, { test: "Table of contents" }]],
     shikiConfig: {
       // For more themes, visit https://shiki.style/themes
-      themes: { light: "gruvbox-light-medium", dark: "gruvbox-dark-hard" },
+      themes: { light: "gruvbox-light-hard", dark: "gruvbox-dark-medium" },
       defaultColor: false,
       wrap: false,
       transformers: [

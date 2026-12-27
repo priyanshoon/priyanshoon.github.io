@@ -6,27 +6,27 @@
 
 @custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
 
-/* Gruvbox Light */
+/* Kanagawa Lotus (Light) */
 :root,
 html[data-theme="light"] {
-  --background: #fbf1c7;
-  --foreground: #3c3836;
-  --title: #282828;
-  --accent: #af3a03;
-  --link: #79740e;
-  --muted: #ebdbb2;
-  --border: #d5c4a1;
+  --background: #f2ecbc;
+  --foreground: #545464;
+  --title: #43436c;
+  --accent: #cc6d00;
+  --link: #3d6b66;
+  --muted: #e4d794;
+  --border: #c0a36e;
 }
 
-/* Gruvbox Dark Hard */
+/* Kanagawa Wave (Dark) */
 html[data-theme="dark"] {
-  --background: #1d2021;
-  --foreground: #ebdbb2;
-  --title: #fbf1c7;
-  --accent: #fe8019;
-  --link: #b8bb26;
-  --muted: #3c3836;
-  --border: #504945;
+  --background: #282828;
+  --foreground: #dcd7ba;
+  --title: #f2ecbc;
+  --accent: #ff9e3b;
+  --link: #7aa89f;
+  --muted: #2a2a37;
+  --border: #54546d;
 }
 
 @theme inline {

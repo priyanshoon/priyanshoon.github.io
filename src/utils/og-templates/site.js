@@ -8,7 +8,8 @@ export default async () => {
       type: "div",
       props: {
         style: {
-          background: "#fbf1c7",
+          color: "#545464",
+          background: "#f2ecbc",
           width: "100%",
           height: "100%",
           display: "flex",
@@ -23,8 +24,8 @@ export default async () => {
                 position: "absolute",
                 top: "-1px",
                 right: "-1px",
-                border: "4px solid #282828",
-                background: "#ebdbb2",
+                border: "4px solid #43436c",
+                background: "#e4d794",
                 opacity: "0.9",
                 borderRadius: "4px",
                 display: "flex",
@@ -39,8 +40,8 @@ export default async () => {
             type: "div",
             props: {
               style: {
-                border: "4px solid #282828",
-                background: "#fbf1c7",
+                border: "4px solid #43436c",
+                background: "#f2ecbc",
                 borderRadius: "4px",
                 display: "flex",
                 justifyContent: "center",

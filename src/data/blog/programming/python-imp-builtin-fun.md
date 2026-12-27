@@ -81,7 +81,7 @@ print(list(squared_nums))
 # [1, 4, 9, 16, 25]
 ```
 
-# Fiter
+# Filter
 
 The built-in [filter](https://docs.python.org/3/library/functions.html#filter) function
 takes a function and an iterable and returns an iterator
