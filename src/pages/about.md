@@ -10,7 +10,7 @@ isn't much to tell anyway.
 ### Contact
 
 - Email: **priyanshoon**[at]**proton**[dot]**me**
-- Public Key - [A2E6290A85E93427AD171040DBFD7B9535CB352F](public_key.asc)
+- Public Key - [A2E6290A85E93427AD171040DBFD7B9535CB352F](/public_key.asc)
 ```
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 
