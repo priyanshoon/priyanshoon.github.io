@@ -4,7 +4,7 @@ export const SITE = {
   profile: "https://github.com/priyanshoon/",
   desc: "this is my little corner on the world wide web where I give my unpopular opinions.",
   title: "priyanshoon",
-  ogImage: "chainsaw_man.jpg",
+  ogImage: "og.png",
   lightAndDarkMode: true,
   postPerIndex: 2,
   postPerPage: 15,
