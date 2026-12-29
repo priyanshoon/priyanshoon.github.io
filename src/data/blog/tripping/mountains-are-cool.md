@@ -36,7 +36,7 @@ hours). After torturing our legs for three hours, we finally reached the
 station and had some chai. After that, we went out, took a cab, and drove to
 the starting point of the mountain.
 
-# Experience that I had!
+## Experience that I had!
 
 I had the most beautiful experience. I didn’t care much about my friends—it was
 fine that they were with me—but while I was climbing, my mind became so clear.
