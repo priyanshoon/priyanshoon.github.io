@@ -1,6 +1,6 @@
 ---
 title: No bullshit pizza guide
-author: Priyanshu Prasad Gupta
+author: Priyanshu Gupta
 pubDatetime: 2026-05-06
 featured: false
 draft: false

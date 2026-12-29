@@ -1,6 +1,6 @@
 ---
 title: Mountains are cool
-author: Priyanshu Prasad Gupta
+author: Priyanshu Gupta
 pubDatetime: 2026-05-03
 featured: true
 draft: false

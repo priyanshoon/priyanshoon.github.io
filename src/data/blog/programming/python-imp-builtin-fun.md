@@ -1,6 +1,6 @@
 ---
 title: Python's map, filter, reduce & zip
-author: Priyanshu Prasad Gupta
+author: Priyanshu Gupta
 pubDatetime: 2026-05-11
 featured: false
 draft: false

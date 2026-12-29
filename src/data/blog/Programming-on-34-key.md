@@ -1,6 +1,6 @@
 ---
 title: Programming on 34 key
-author: Priyanshu Prasad Gupta
+author: Priyanshu Gupta
 pubDatetime: 2025-09-11
 featured: true
 draft: false

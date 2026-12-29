@@ -1,6 +1,6 @@
 ---
 title: Using Curl Better
-author: Priyanshu Prasad Gupta
+author: Priyanshu Gupta
 pubDatetime: 2023-07-06
 featured: false
 draft: false
