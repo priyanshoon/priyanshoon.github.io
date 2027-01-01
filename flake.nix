@@ -15,6 +15,7 @@
             pkgs.pnpm
             pkgs.typescript
             pkgs.astro-language-server
+            pkgs.codegraph
           ];
         };
       }
